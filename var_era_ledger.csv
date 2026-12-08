@@ -1878,3 +1878,8 @@ season,date,home,away,market,label,direction,line,actual,won,blended_hit_rate,n_
 2627,2026-12-02,Liverpool,Sunderland,away_sot,Sunderland shots on target,UNDER,4.5,2.0,True,83.3,24
 2627,2026-12-02,Man City,Leeds,away_corners,Leeds corners,UNDER,5.5,5.0,True,75.0,24
 2627,2026-12-03,Tottenham,Fulham,away_goals,Fulham to score,UNDER,1.5,1.0,True,79.2,24
+2627,2026-12-05,Man United,Coventry,away_corners,Coventry corners,UNDER,5.5,5.0,True,84.6,26
+2627,2026-12-05,Leeds,Ipswich,away_corners,Ipswich corners,UNDER,5.5,2.0,True,84.6,26
+2627,2026-12-06,Newcastle,Sunderland,away_goals,Sunderland to score,UNDER,1.5,1.0,True,76.9,26
+2627,2026-12-06,Newcastle,Sunderland,home_corners,Newcastle corners,UNDER,5.5,16.0,False,76.9,26
+2627,2026-12-06,Newcastle,Sunderland,away_corners,Sunderland corners,UNDER,5.5,0.0,True,80.8,26
