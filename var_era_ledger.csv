@@ -1894,3 +1894,10 @@ season,date,home,away,market,label,direction,line,actual,won,blended_hit_rate,n_
 2627,2026-12-13,Sunderland,Nott'm Forest,home_sot,Sunderland shots on target,UNDER,4.5,3.0,True,78.6,28
 2627,2026-12-13,Crystal Palace,Man United,home_corners,Crystal Palace corners,UNDER,5.5,0.0,True,78.6,28
 2627,2026-12-14,Hull,Tottenham,home_sot,Hull shots on target,UNDER,4.5,5.0,False,75.0,28
+2627,2026-12-19,Leeds,Fulham,away_goals,Fulham to score,UNDER,1.5,0.0,True,80.0,30
+2627,2026-12-19,Leeds,Fulham,home_corners,Leeds corners,UNDER,5.5,5.0,True,76.7,30
+2627,2026-12-19,Bournemouth,Coventry,away_corners,Coventry corners,UNDER,5.5,3.0,True,86.7,30
+2627,2026-12-20,Sunderland,Crystal Palace,away_corners,Crystal Palace corners,UNDER,5.5,2.0,True,76.7,30
+2627,2026-12-20,Arsenal,Man United,away_goals,Man United to score,UNDER,1.5,2.0,False,76.7,30
+2627,2026-12-20,Brighton,Ipswich,away_corners,Ipswich corners,UNDER,5.5,1.0,True,76.7,30
+2627,2026-12-21,Chelsea,Aston Villa,match_cards,Total match cards,OVER,3.5,8.0,True,86.7,30
