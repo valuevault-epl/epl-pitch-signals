@@ -1907,3 +1907,11 @@ season,date,home,away,market,label,direction,line,actual,won,blended_hit_rate,n_
 2627,2026-12-27,Man United,Nott'm Forest,away_corners,Nott'm Forest corners,UNDER,5.5,2.0,True,81.2,32
 2627,2026-12-27,Coventry,Chelsea,home_corners,Coventry corners,UNDER,5.5,5.0,True,78.2,32
 2627,2026-12-27,Crystal Palace,Arsenal,home_corners,Crystal Palace corners,UNDER,5.5,1.0,True,75.0,32
+2627,2026-12-29,Hull,Leeds,home_corners,Hull corners,UNDER,5.5,2.0,True,79.5,34
+2627,2026-12-30,Newcastle,Nott'm Forest,away_corners,Nott'm Forest corners,UNDER,5.5,9.0,False,79.5,34
+2627,2026-12-30,Man United,Sunderland,away_corners,Sunderland corners,UNDER,5.5,5.0,True,85.3,34
+2627,2026-12-30,Crystal Palace,Bournemouth,home_corners,Crystal Palace corners,UNDER,5.5,3.0,True,82.4,34
+2627,2026-12-30,Coventry,Brentford,home_corners,Coventry corners,UNDER,5.5,2.0,True,82.3,34
+2627,2026-12-30,Fulham,Arsenal,home_goals,Fulham to score,UNDER,1.5,1.0,True,79.5,34
+2627,2026-12-30,Ipswich,Chelsea,home_corners,Ipswich corners,UNDER,5.5,1.0,True,76.5,34
+2627,2026-12-30,Ipswich,Chelsea,match_cards,Total match cards,OVER,3.5,4.0,True,79.4,34
